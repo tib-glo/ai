@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1760673402820,
+    "task": "hello",
+    "response": {
+      "task": "hello",
+      "type": "general",
+      "summary": "Simulated result for task \"hello\".",
+      "actionItems": [
+        "1) Understand \"hello\"",
+        "2) Produce short summary",
+        "3) (Simulated) suggested steps"
+      ],
+      "metadata": {
+        "processedAt": "2025-10-17T03:56:42.820Z",
+        "simulatedConfidence": "85%"
+      }
+    },
+    "timestamp": "2025-10-17T03:56:42.820Z"
+  }
+]
